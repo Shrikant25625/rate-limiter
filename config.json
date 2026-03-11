@@ -1,0 +1,6 @@
+{
+    "max_requests": 10,
+    "window_seconds": 60,
+    "bucket_capacity": 10,
+    "refill_rate": 1
+}
